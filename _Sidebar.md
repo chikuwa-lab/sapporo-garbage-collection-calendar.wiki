@@ -1,3 +1,4 @@
 - [ホーム](https://github.com/chikuwa-lab/sapporo-garbage-collection-calendar/wiki)
   - プロジェクト
     - [プロジェクト憲章](https://github.com/chikuwa-lab/sapporo-garbage-collection-calendar/wiki/Project-Charter)
+    - [プロジェクト計画](https://github.com/chikuwa-lab/sapporo-garbage-collection-calendar/wiki/Project-Plan)
