@@ -1,3 +1,3 @@
-* Home
+* [[ Home ]]
   * Project
-    * Project-Charter
+    * [[ Project-Charter ]]
